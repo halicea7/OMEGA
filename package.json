@@ -1,0 +1,26 @@
+{
+  "name": "omega",
+  "version": "1.0.0",
+  "description": "SSH tunnel manager for Kali Linux security tools",
+  "main": "main/index.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "concurrently \"vite\" \"wait-on http://localhost:5173 && electron .\"",
+    "build": "vite build && electron-builder",
+    "pack": "electron-builder --dir"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.0.2",
+    "autoprefixer": "^10.4.19",
+    "concurrently": "^9.0.1",
+    "electron": "^42.3.0",
+    "electron-builder": "^26.8.1",
+    "postcss": "^8.4.38",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tailwindcss": "^3.4.4",
+    "vite": "^8.0.14",
+    "wait-on": "^8.0.0"
+  }
+}

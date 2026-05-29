@@ -1,0 +1,13 @@
+appId: com.gwit.OMEGA
+productName: OMEGA
+mac:
+  target: dmg
+  category: public.app-category.developer-tools
+  icon: assets/icon.icns
+files:
+  - dist/**
+  - main/**
+  - shared/**
+  - assets/**
+  - preload.js
+  - webview-preload.js
